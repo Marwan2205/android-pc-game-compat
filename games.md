@@ -10,8 +10,8 @@ Device: OPPO Reno14 F (Snapdragon 6 Gen 1 / Adreno 710)
 | GTA IV | DX9 | Winlator | 10–15 FPS | Vortek + `commandline.txt` optimizations + `-availablevidmem 256`; GameHub unsuitable (fewer Wine control options) |
 | Company of Heroes | DX9 | Winlator (Cmod, adreno-fix) | 20–30 FPS | DXVK 1.10.3 more stable than 2.3.1; CPU-bound (Box64 AI translation), not GPU |
 | NFS Most Wanted (2005, Black Edition) | — | GameHub | 40–50 FPS | Highest settings, shadows set to medium |
-| Total Overdose | — | — | ~80 FPS | Unstable — thermal throttling after extended play |
-| Trine 2 | — | — | ~20 FPS | Low confidence in this figure, needs re-verification |
+| Total Overdose | — | Gamehub | ~80 FPS | Unstable — thermal throttling after extended play |
+| Trine 2 | — | Gamehub | ~20 FPS | Low confidence in this figure, needs re-verification |
 | Stray | DX12/UE4 (VKD3D-Proton) | Winlator | Unstable | Optimization attempts caused crashes; revert to defaults |
 | Max Payne 2 | DX8 | — | Unrunnable | DllMain deadlock on ARM |
 | Battlefield 3 | DX11 | — | Not yet tested | — |
